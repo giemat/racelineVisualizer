@@ -4,8 +4,7 @@ Python project to visualize a racing track with inner/outer bounds and an option
 
 ## Files
 
-- `circle_track.csv` — track centerline points with width values.
-- `raceline.json` — ordered raceline waypoint data.
+- `tracks/*.csv` — centerline points of track with width values.
 - `visualize.py` — command-line runner.
 - `track_visualizer/io.py` — data loading helpers.
 - `track_visualizer/geometry.py` — boundary computation.
