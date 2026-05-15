@@ -1,0 +1,16 @@
+# track: ./../racetrack-database/tracks/Nuerburgring.csv
+# track: tracks/centerline_1.csv
+track: fsg_skidpad.csv
+
+racelines: []
+# racelines:
+#   - path: ./../raceline_gen/nuerburgring.json
+#     label: "My"
+#   - path: ./../racetrack-database/racelines/Nuerburgring.csv
+#     label: "Their"
+
+# output: nuerburgring.png
+
+output: null
+
+title: null
